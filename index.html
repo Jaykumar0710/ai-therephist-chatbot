@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Therapist Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="chat-container">
+    <div class="header">
+        <h1>AI Therapist Chatbot 💙</h1>
+        <p>Emotional Wellness Support for Students</p>
+    </div>
+
+    <div id="chatbox" class="chatbox"></div>
+
+    <div id="typing" class="typing hidden">
+        <span></span><span></span><span></span>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="Share your thoughts..." />
+        <button onclick="sendMessage()" class="send-btn">➤</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
